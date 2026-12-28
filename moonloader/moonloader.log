@@ -1,5 +1,5 @@
-[23:15:15.510869] (system)	Session started.
-[23:15:15.511872] (debug)	Module handle: 54EC0000
+[15:47:06.716034] (system)	Session started.
+[15:47:06.716034] (debug)	Module handle: 503C0000
 
 MoonLoader v.026.5-beta loaded.
 Developers: FYP, hnnssy, EvgeN 1137
@@ -7,32 +7,39 @@ Developers: FYP, hnnssy, EvgeN 1137
 Copyright (c) 2016, BlastHack Team
 http://blast.hk/moonloader/
 
-[23:15:15.511872] (info)	Working directory: C:\Users\felip\Documents\gitieiMEd\moonloader
-[23:15:15.511872] (debug)	FP Control: 0009001F
-[23:15:15.511872] (debug)	Game: GTA SA 1.0.0.0 US
-[23:15:15.511872] (system)	Installing pre-game hooks...
-[23:15:15.526506] (system)	Hooks installed.
-[23:15:18.802936] (debug)	Initializing opcode handler table
-[23:15:18.802936] (debug)	package.path = C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?\init.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\?.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\?\init.lua;.\?.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?.luac;C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?\init.luac;C:\Users\felip\Documents\gitieiMEd\moonloader\?.luac;C:\Users\felip\Documents\gitieiMEd\moonloader\?\init.luac;.\?.luac
-[23:15:18.802936] (debug)	package.cpath = C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?.dll;
-[23:15:18.803940] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\animation-manager.lua'...
-[23:15:18.805222] (debug)	New script: 0713241C
-[23:15:18.835888] (system)	Animation Manager: Loaded successfully.
-[23:15:18.835888] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\builder_mod.lua'...
-[23:15:18.835888] (debug)	New script: 0713138C
-[23:15:18.847434] (system)	Universal Builder Mod: Loaded successfully.
-[23:15:18.847434] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\changer.lua'...
-[23:15:18.847434] (debug)	New script: 071325C4
-[23:15:18.850436] (system)	In-Game Commands Changer: Loaded successfully.
-[23:15:18.850436] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\models_database.lua'...
-[23:15:18.850436] (debug)	New script: 07131D7C
-[23:15:18.855437] (system)	models_database.lua: Loaded successfully.
-[23:15:18.855437] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\Teleporter.lua'...
-[23:15:18.855437] (debug)	New script: 07131F24
-[23:15:18.860009] (system)	Teleporter: Loaded successfully.
-[23:15:18.860009] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\visual-veh-spawner.lua'...
-[23:15:18.860009] (debug)	New script: 06CCC57C
-[23:15:18.878088] (system)	Lua Visual Veh Spawner: Loaded successfully.
-[23:15:18.878088] (system)	models_database.lua: Script terminated. (07131D7C)
-[23:15:21.732058] (system)	Installing post-load hooks...
-[23:15:21.733097] (system)	Hooks installed.
+[15:47:06.716034] (info)	Working directory: C:\Users\felip\Documents\gitieiMEd\moonloader
+[15:47:06.716034] (debug)	FP Control: 0009001F
+[15:47:06.716034] (debug)	Game: GTA SA 1.0.0.0 US
+[15:47:06.716034] (system)	Installing pre-game hooks...
+[15:47:06.718060] (system)	Hooks installed.
+[15:47:09.637946] (debug)	Initializing opcode handler table
+[15:47:09.637946] (debug)	package.path = C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?\init.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\?.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\?\init.lua;.\?.lua;C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?.luac;C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?\init.luac;C:\Users\felip\Documents\gitieiMEd\moonloader\?.luac;C:\Users\felip\Documents\gitieiMEd\moonloader\?\init.luac;.\?.luac
+[15:47:09.637946] (debug)	package.cpath = C:\Users\felip\Documents\gitieiMEd\moonloader\lib\?.dll;
+[15:47:09.672012] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\animation-manager.lua'...
+[15:47:09.672012] (debug)	New script: 06C0A2AC
+[15:47:09.679515] (system)	Animation Manager: Loaded successfully.
+[15:47:09.679515] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\builder_mod.lua'...
+[15:47:09.680515] (debug)	New script: 06C0A94C
+[15:47:09.690082] (system)	Universal Builder Mod: Loaded successfully.
+[15:47:09.690082] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\changer.lua'...
+[15:47:09.690082] (debug)	New script: 0729FAF4
+[15:47:09.691083] (system)	In-Game Commands Changer: Loaded successfully.
+[15:47:09.692083] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\models_database.lua'...
+[15:47:09.692083] (debug)	New script: 0729F7A4
+[15:47:09.696596] (system)	models_database.lua: Loaded successfully.
+[15:47:09.696596] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\Teleporter.lua'...
+[15:47:09.696596] (debug)	New script: 0729F454
+[15:47:09.700598] (system)	Teleporter: Loaded successfully.
+[15:47:09.700598] (system)	Loading script 'C:\Users\felip\Documents\gitieiMEd\moonloader\visual-veh-spawner.lua'...
+[15:47:09.700598] (debug)	New script: 0729FC9C
+[15:47:09.712418] (system)	Lua Visual Veh Spawner: Loaded successfully.
+[15:47:09.713419] (system)	models_database.lua: Script terminated. (0729F7A4)
+[15:47:22.362081] (system)	Installing post-load hooks...
+[15:47:22.362081] (system)	Hooks installed.
+[15:48:16.205474] (system)	Unloading...
+[15:48:16.205474] (system)	Animation Manager: Script terminated. (06C0A2AC)
+[15:48:16.206499] (system)	Universal Builder Mod: Script terminated. (06C0A94C)
+[15:48:16.208048] (system)	In-Game Commands Changer: Script terminated. (0729FAF4)
+[15:48:16.211657] (system)	Teleporter: Script terminated. (0729F454)
+[15:48:16.229348] (system)	Lua Visual Veh Spawner: Script terminated. (0729FC9C)
+[15:48:16.236043] (system)	Session terminated.

@@ -1,0 +1,54 @@
+JOALHE Vulgari
+JOA_TIT Vulgari
+JOA_PRE Presentes
+JOA_COR Correntes
+JOA_REL Rel¶gios
+JOA_NOM Joia
+JOA_PCO Preúo
+JOA_A Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher.~N~~k~~PED_SPRINT~ Ver~N~~k~~VEHICLE_ENTER_EXIT~ Sair
+JOA_B Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher a joia.~N~~k~~PED_SPRINT~ Ver de perto~N~~k~~VEHICLE_ENTER_EXIT~ Voltar
+JOA_C ~k~~PED_SPRINT~ Comprar~N~~k~~VEHICLE_ENTER_EXIT~ Voltar
+JOA01 Brincos de prata
+JOA02 Pulseira de prata
+JOA03 Alianúa de ouro
+JOA04 Colar de pûrolas
+JOA05 Colar com rubi
+JOA06 Solitòrio de diamante
+JOA07 Pulseira de safiras
+JOA08 Colar de diamantes
+JOA09 Cubana de prata
+JOA10 Cubana de ouro
+JOA11 Corrente de prata
+JOA12 Corrente de ouro
+JOA13 Corrente cifröo
+JOA14 Corrente com cruz
+JOA15 Gnocchi de ouro
+JOA16 Gnocchi de prata
+JOA17 Crowex de prata
+JOA18 Crowex de ouro
+JOA19 Rel¶gio na caixa
+GNOCCHI Gnocchi
+GNO_TIT Gnocchi
+GNO01 Brincos Firenze
+GNO02 Pulseira Tricolore
+GNO03 Alianúa Roma
+GNO04 Colar Capri
+GNO05 Colar Verona
+GNO06 Anel Milano
+GNO07 Pulseira Venezia
+GNO08 Colar Bandiera
+GNO19 Rel¶gio Torino
+GNO09 Grumetta prata
+GNO10 Grumetta ouro
+GNO11 Corda prata
+GNO12 Corda ouro
+GNO13 Cifröo Gnocchi
+GNO14 Cruz Gnocchi
+GNO15 Gnocchi de ouro
+GNO16 Gnocchi de prata
+JOA_SEM ~s~Vocü nöo tem dinheiro para esta joia.
+JOA_JA ~s~Vocü jò estò usando esta joia.
+JOA_MAO ~s~Vocü jò estò levando uma joia. Entregue o presente antes de comprar outra.
+JOA_OK ~s~Compra feita!
+JOA_H3 O presente estò com vocü. Leve-o na möo a um encontro, pare na frente da namorada e aperte ~k~~PED_ANSWER_PHONE~ para entregar.
+JOA_AM ~s~Ela adorou a joia! O namoro avanúou ~g~~1~ ~s~pontos.

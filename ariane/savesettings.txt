@@ -1,0 +1,190 @@
+settings_version 2
+window_width 1296
+window_height 839
+window_x 100
+window_y 100
+window_maximized 0
+save_destination 0
+confirm_reload_game 1
+automatic_backups 1
+automatic_backup_interval 300
+automatic_backup_keep 10
+custom_import_start_id 18631
+show_editor_window 0
+show_instance_window 0
+show_log_window 0
+show_help_window 0
+show_shortcuts_window 0
+show_time_weather_window 0
+show_view_window 0
+show_rendering_window 0
+show_browser_window 0
+show_diff_window 0
+show_tools_window 0
+toast_enabled 1
+toast_category_0 1
+toast_category_1 1
+toast_category_2 1
+toast_category_3 1
+toast_category_4 1
+toast_category_5 1
+time_hour 12
+time_minute 0
+current_area 6
+weather_old 0
+weather_new 0
+weather_interpolation 0
+extra_colours -1
+day_night_balance 0
+wet_road_effect 0
+neo_light_map_strength 0
+camera_position 1789 -1667.40002 66.4000015
+camera_target 1760.08691 -1636.35327 39.9403458
+camera_fov 60
+draw_target 0
+selection_highlight_opacity 25
+render_collision 0
+render_zones 0
+render_map_zones 0
+render_navig_zones 0
+render_info_zones 0
+render_cull_zones 0
+render_attrib_zones 0
+render_light_effects 1
+render_effect_markers 0
+render_legacy_ped_paths 0
+render_legacy_car_paths 0
+render_sa_ped_paths 0
+render_sa_ped_path_walkers 0
+render_sa_car_paths 0
+render_sa_car_path_traffic 0
+render_sa_area_grid 0
+sa_ped_path_walker_count 12
+sa_car_path_traffic_count 10
+sa_car_path_traffic_speed_scale 1
+sa_car_path_traffic_freeze_routes 0
+render_sa_car_path_parked_cars 0
+sa_car_path_parked_car_count 8
+render_water 1
+play_animations 1
+render_mode 0
+draw_distance 1
+fly_acceleration 1
+fly_speed 2
+fly_fast_mul 2
+fly_slow_mul 0.5
+fov_wheel_step 2
+render_all_timed_objects 0
+render_all_areas 0
+ipl_filter_search ""
+ipl_visible "DATA/MAPS/SF_Tags.ipl" 1
+ipl_visible "data\\maps\\churchlite.ipl" 1
+ipl_visible "DATA\\MAPS\\country\\countN2.ipl" 1
+ipl_visible "DATA\\MAPS\\country\\countryE.ipl" 1
+ipl_visible "DATA\\MAPS\\country\\countryN.ipl" 1
+ipl_visible "DATA\\MAPS\\country\\countrys.ipl" 1
+ipl_visible "DATA\\MAPS\\country\\countryW.ipl" 1
+ipl_visible "DATA\\MAPS\\country\\effects.ipl" 1
+ipl_visible "DATA\\MAPS\\EHI\\EHI.ipl" 1
+ipl_visible "data\\maps\\grgx_park.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\gen_int1.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\gen_int2.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\gen_int3.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\gen_int4.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\gen_int5.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\gen_intb.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\int_cont.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\int_LA.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\int_SF.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\int_veg.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\savehous.ipl" 1
+ipl_visible "DATA\\MAPS\\interior\\stadint.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAe.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAe2.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAhills.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAn.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAn2.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAs.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAs2.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAw.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAw2.ipl" 1
+ipl_visible "DATA\\MAPS\\LA\\LAwn.ipl" 1
+ipl_visible "DATA\\MAPS\\leveldes\\levelmap.ipl" 1
+ipl_visible "DATA\\MAPS\\leveldes\\seabed.ipl" 1
+ipl_visible "DATA\\MAPS\\lvforest.ipl" 1
+ipl_visible "DATA\\MAPS\\newforestloc.ipl" 1
+ipl_visible "DATA\\MAPS\\ProperFixes.ipl" 1
+ipl_visible "DATA\\MAPS\\SF\\SFe.ipl" 1
+ipl_visible "DATA\\MAPS\\SF\\SFn.ipl" 1
+ipl_visible "DATA\\MAPS\\SF\\SFs.ipl" 1
+ipl_visible "DATA\\MAPS\\SF\\SFse.ipl" 1
+ipl_visible "DATA\\MAPS\\SF\\SFw.ipl" 1
+ipl_visible "data\\maps\\Urbanize.ipl" 1
+ipl_visible "data\\maps\\Urbanize - AirConds.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Benches.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Bins.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Boxes.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Chairs.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Fences.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Garbage.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Lights.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Mails.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Roofs.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Street Side.ipl" 1
+ipl_visible "data\\maps\\Urbanize - Vases.ipl" 1
+ipl_visible "DATA\\MAPS\\vegas\\vegasE.ipl" 1
+ipl_visible "DATA\\MAPS\\vegas\\vegasN.ipl" 1
+ipl_visible "DATA\\MAPS\\vegas\\vegasS.ipl" 1
+ipl_visible "DATA\\MAPS\\vegas\\vegasW.ipl" 1
+render_postfx 1
+aa_samples 1
+use_blur_ambient 1
+override_blur_ambient 1
+colour_filter 8
+radiosity 0
+building_pipe 8
+backface_culling 1
+ps2_alpha_test 0
+alpha_ref 100
+render_background 1
+enable_fog 1
+enable_timecycle_boxes 1
+gizmo_enabled 1
+gizmo_mode 0
+gizmo_space 1
+gizmo_snap 0
+gizmo_snap_angle 15
+gizmo_snap_translate 1
+place_snap_to_objects 1
+place_snap_to_ground 1
+drag_follow_ground 1
+drag_align_to_surface 0
+brush_z_offset 0
+brush_align_to_surface 0
+brush_yaw_min 0
+brush_yaw_max 0
+brush_spacing 2
+brush_radius 8
+brush_count 1
+brush_delay_ms 800
+editor_camera_name "default"
+editor_model_filter ""
+editor_txd_filter ""
+editor_highlight_matches 0
+browser_selected_category -1
+browser_selected_ide ""
+browser_thumbnail_view 1
+browser_active_tab 0
+browser_category_filter ""
+browser_ide_filter ""
+browser_search_filter ""
+browser_favourites_filter ""
+browser_prefab_filter ""
+browser_selected_prefab -1
+browser_selected_object -1
+diff_filter 0
+water_snap_enabled 1
+water_snap_size 4
+water_sub_mode 0
+water_create_shape 0
+water_create_z 0

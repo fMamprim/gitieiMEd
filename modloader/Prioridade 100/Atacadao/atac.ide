@@ -1,0 +1,15 @@
+objs
+19560, atac_casca, atac, 299, 0
+19561, atac_racks1, atac, 299, 0
+19562, atac_racks2, atac, 299, 0
+19563, atac_racks3, atac, 299, 0
+19564, atac_racks4, atac, 299, 0
+19565, atac_centro, atac, 299, 0
+19566, atac_horti, atac, 299, 0
+19567, atac_frios, atac, 299, 0
+19568, atac_caixas, atac, 299, 0
+19569, atac_detalhes, atac, 299, 0
+19570, atac_alfa, atac, 299, 2097156
+19571, atac_carros, atac, 150, 2097152
+19572, atacf_dia, atacf, 299, 0
+end

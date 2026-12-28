@@ -1,0 +1,185 @@
+LME01 Esta ž a Tableau, a loja de m¦veis de grife. Pare na marca em frente ao balcšo para ver o cat˜logo.
+LME02 Esta ž a Cheap Furn, a ponta de estoque de m¦veis. Pare na marca em frente ao balcšo para ver o cat˜logo.
+LME03 Esta ž a Homebuys, m¦veis para a fam¢lia. Pare na marca em frente ao balcšo para ver o cat˜logo.
+LM_CAT Categoria
+LM_PCO Preœo
+LM_A Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher.~N~~k~~PED_SPRINT~ Confirmar~N~~k~~VEHICLE_ENTER_EXIT~ Sair
+LM_B Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher.~N~~k~~PED_SPRINT~ Comprar~N~~k~~VEHICLE_ENTER_EXIT~ Voltar
+LM_SEM ~s~VocŸ nšo tem dinheiro para este m¦vel.
+LM_NAO ~s~Este m¦vel nšo cabe em nenhum lugar dessa casa.
+LM_CHE ~s~VocŸ j˜ tem 3 destes nessa casa.
+LM_PRA Entregar em
+LM_C Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher.~N~~k~~PED_SPRINT~ Comprar~N~~k~~VEHICLE_ENTER_EXIT~ Voltar
+LM_OK ~s~Compra feita! O m¦vel vai para a sua casa.
+LM_ENV Os m¦veis všo ser entregues na casa do CJ, na Grove Street. Procure a caixa de papelšo perto da porta.
+LM_EN2 Os m¦veis j˜ foram entregues. Em cada casa, procure a caixa de papelšo perto da porta.
+LMC_H Aperte ~k~~PED_ANSWER_PHONE~ para abrir a caixa e escolher onde p§r os m¦veis novos.
+LMC_HD Aperte ~k~~PED_ANSWER_PHONE~ para abrir a caixa dos m¦veis antigos.
+LMC_TIT Meus m¦veis
+LMC_ESC M¦veis novos
+LMC_ANT M¦veis antigos
+LMC_VEN Vender por $~1~
+LMC_S1 Vender
+LMC_S2 Nšo vender
+LMC_VOK ~s~M¦vel vendido.
+LMC_QTD Qtd.
+LMC_N ~1~
+LMC_MAI Mais...
+LMC_ONX Onde p§r
+LMC_HOJ Est˜ l˜
+LMC_LIV Vaga livre
+LMC_ORI M¦vel antigo
+LMC_A Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher.~N~~k~~PED_SPRINT~ Ver os lugares~N~~k~~VEHICLE_ENTER_EXIT~ Fechar
+LMC_B Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher.~N~~k~~PED_SPRINT~ P§r aqui~N~~k~~VEHICLE_ENTER_EXIT~ Voltar
+LMC_OK ~s~Pronto! O m¦vel est˜ no lugar.
+LMC_R1 Guardar na caixa
+LMC_R2 Deixar aqui
+LMG01 ~s~Pronto! O m¦vel antigo est˜ na caixa da cozinha.
+LMO01 Sof˜ original
+LMO02 Poltrona orig. 1
+LMO03 Poltrona orig. 2
+LMO04 Mesinha original
+LMO06 TV original
+LMO07 Aparador original
+LMO08 Jantar original
+LMO09 Planta da escada
+LMO10 Planta da cozinha
+LMO11 Quadro original
+LMO14 Cama original
+LMO15 C§moda original
+LMO16 C§moda da janela
+LMO17 Criado original
+LMO20 Quadro do quarto
+LMI01 Sof˜ Milšo
+LMI02 Sof˜ Oslo
+LMI03 Sof˜ Bauhaus
+LMI04 Poltrona Milšo
+LMI05 Poltrona Oslo
+LMI06 Poltrona Bauhaus
+LMI07 Mesa Aranha
+LMI08 Mesa Eclipse
+LMI09 Mesa L™mina
+LMI10 Tapete Lunar
+LMI11 Tapete Xadrez
+LMI12 Tapete Linear
+LMI13 TV Esfera
+LMI14 TV Tela Fina
+LMI15 C§moda N¦rdica
+LMI16 Aparador Noir
+LMI17 Aparador Limšo
+LMI18 Estante Noir
+LMI19 Jantar Cristal
+LMI20 Jantar Redondo
+LMI21 Jantar Carrara
+LMI22 Cama Tatame
+LMI23 Cama Aœo
+LMI24 Cama Onda
+LMI25 Lumin˜ria Retr§
+LMI26 Lumin˜ria Taœa
+LMI27 Lumin˜ria Spots
+LMI28 Palmeira
+LMI29 Vaso Alto
+LMI30 Jardineira
+LMI31 Som Pedestal
+LMI32 Som Prata
+LMI33 Torre de Som
+LMI34 Quadro Skyline
+LMI35 Quadro Palmeiras
+LMI36 Quadro Lowrider
+LMI37 Quadro Blocos
+LMI38 Escultura Passo
+LMI41 Sof˜ Florido
+LMI42 Sof˜ Xadrez
+LMI43 Sof˜ Azul
+LMI44 Poltrona Florida
+LMI45 Poltrona Xadrez
+LMI46 Poltrona Azul
+LMI47 Pufe Saco
+LMI48 Mesa de Bambu
+LMI49 Mesa Bandeja
+LMI50 Tapete Lil˜s
+LMI51 Tapete Tranœado
+LMI52 TV de Madeira
+LMI53 C§moda de Pinho
+LMI54 Arm˜rio de Pinho
+LMI55 Baª de Pinho
+LMI56 Jantar Lanchonete
+LMI57 Jantar de Pinho
+LMI58 Colch¨es
+LMI59 Cama de Ferro
+LMI60 Cama de Solteiro
+LMI61 Abajur de Lava
+LMI62 Vaso de Folhas
+LMI63 Vaso Vermelho
+LMI64 R˜dio no Criado
+LMI65 Quadro Gato Preto
+LMI66 Quadro Gato Branco
+LMI67 Quadro de Frutas
+LMI71 Sof˜ Patchwork
+LMI72 Sof˜ Camurœa
+LMI73 Sof˜ de Couro
+LMI74 Poltrona Patchwork
+LMI75 Poltrona Camurœa
+LMI76 Poltrona de Couro
+LMI77 Mesa de Carvalho
+LMI78 Mesa de Mogno
+LMI79 Mesa Curva
+LMI80 Tapete Persa
+LMI81 Tapete Vinho
+LMI82 TV Preta
+LMI83 TV com Rack
+LMI84 Aparador Cl˜ssico
+LMI85 C§moda Larga
+LMI86 Estante de Livros
+LMI87 Jantar Fam¢lia
+LMI88 Jantar Colonial
+LMI89 Cama Listrada
+LMI90 Cama Provenœal
+LMI91 Cama com Estante
+LMI92 Lumin˜ria Cl˜ssica
+LMI93 Abajur de Vidro
+LMI94 Dracena
+LMI95 Ficus
+LMI96 Buxinho
+LMI97 Som de M¦vel
+LMI98 Som com Vitrola
+LMI99 Quadro P§r do Sol
+LMI100 Quadro Lago
+LMI101 Quadro Navio
+LMV01 Sof˜ da sala
+LMV02 Poltrona da frente
+LMV03 Poltrona do meio
+LMV04 Mesa de centro
+LMV05 Tapete da sala
+LMV06 Canto da TV
+LMV07 Aparador da sala
+LMV08 Mesa de jantar
+LMV09 Pž da escada
+LMV10 Canto da cozinha
+LMV11 Quadro da sala
+LMV12 Parede da sala
+LMV13 Entrada
+LMV14 Cama
+LMV15 C§moda do quarto
+LMV16 Canto da janela
+LMV17 Criado-mudo
+LMV18 Parede do quarto
+LMV19 Tapete do quarto
+LMV20 Quadro do quarto
+LMV21 Fim do corredor
+LMT01 Tableau
+LMT02 Cheap Furn
+LMT03 Homebuys
+LMH01 Casa do CJ
+LMK01 Sof˜s
+LMK02 Poltronas
+LMK03 Mesas de centro
+LMK04 Tapetes
+LMK05 Televis¨es
+LMK06 Arm˜rios
+LMK07 Mesas de jantar
+LMK08 Camas
+LMK09 Lumin˜rias
+LMK10 Plantas
+LMK11 Som
+LMK12 Arte

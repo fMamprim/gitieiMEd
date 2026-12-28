@@ -1,3 +1,74 @@
+v0.3.10 (Aug 8 2026)
+-----------------------
+ * Added support for loading the modloader folder next to the ASI (e.g. scripts/modloader/) [[#142](https://github.com/thelink2012/modloader/pull/142) — contributed by [@sndth](https://github.com/sndth)]
+ * Improved id limit adjusters compatibility [[#139](https://github.com/thelink2012/modloader/pull/139) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+
+v0.3.9 (May 16 2026)
+-----------------------
+ * Added audio support for GTA III and Vice City [[#135](https://github.com/thelink2012/modloader/pull/135) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+ * Improved FXT parser to trim trailing spaces similar to CLEO [[#137](https://github.com/thelink2012/modloader/pull/137) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+ * Improved support for ASI plugins that open files during `DllMain` initialization [[#137](https://github.com/thelink2012/modloader/pull/137) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+ * Improved the way paths are translated during the dance between CLEO, ASIs and EXE [[#130](https://github.com/thelink2012/modloader/pull/130) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+ * Improved compatibility with handling limit adjusters [[#137](https://github.com/thelink2012/modloader/pull/137) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+ * Improved compatibility with ZMenu [[#122](https://github.com/thelink2012/modloader/pull/122) — contributed by [@TheComputerGuy96](https://github.com/TheComputerGuy96)]
+ * Fixed issue where having `coach.dff|txd` from both `gta3.img` and `player.img` would load only one or the other [[#120](https://github.com/thelink2012/modloader/pull/120) — contributed by [@rokuniichi](https://github.com/rokuniichi)]
+ * Fixed load screen crashes when having a corrupted data file cache [[#129](https://github.com/thelink2012/modloader/pull/129) — contributed by [@Fabio3rs](https://github.com/Fabio3rs)]
+ * Support for adjusting maximum mod priority in `modloader.ini` [[#132](https://github.com/thelink2012/modloader/pull/132) — contributed by [@Fabio3rs](https://github.com/Fabio3rs)]
+ * Support for arbitrarily named SCM scripts (e.g. `main_d.scm`) required by gtadebug [[#130](https://github.com/thelink2012/modloader/pull/130) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+ * Support for `MAPZONE` definitions in GTA III [[#130](https://github.com/thelink2012/modloader/pull/130) — contributed by [@CookiePLMonster](https://github.com/CookiePLMonster)]
+ * Continuous deployment pipeline [[#133](https://github.com/thelink2012/modloader/pull/133) — contributed by [@Fabio3rs](https://github.com/Fabio3rs)]
+
+v0.3.7 (Jan 20 2018)
+-----------------------
+ * Fixed an original game bug causing CdStreamSync to deadlock randomly (included an export for other mods to check if this std.stream build is aware of this bug and fixes it).
+ * Fixed path translation heuristics for LoadLibrary, so explicitly loading system DLLs does not fail anymore.
+
+v0.3.5 (Nov 12 2016)
+------------------------
+ * Fixed III/VC streaming corrupting on 2nd/3rd new game.
+ * Support for path translation in ASIs compiled in VS2015+.
+
+v0.3.4 (Jun 22 2016)
+------------------------
+ * Support for GTA III, Vice City and San Andreas.
+ * Support for Fastman92 Limit Adjuster 32 bit id limits.
+
+v0.3.3 (Jun 19 2016)
+------------------------
+ * Support for III/VC splash sprites.
+ * Support for III/VC script sprites (but uses SA directory structure, not III/VC one).
+ * Support for overloading and loading cdstreams on III/VC.
+ * Fixed a problem with the CLEO injector.
+ * Fixed III crashing with collision mods.
+ * Fixed Vice City crashing with map mods containing collision left overs.
+
+v0.3.2 (Jun 17 2016)
+------------------------
+ * Support for III/VC data files
+    + gta.dat, IDEs, IPLs
+	+ carcols.dat
+	+ cullzones.dat
+	+ fistfite.dat
+	+ handling.cfg
+	+ object.dat
+	+ particle.cfg
+	+ ped.dat
+	+ pedgrp.dat
+	+ pedstats.dat
+	+ surface.dat
+	+ timecyc.dat
+	+ waterpro.dat
+	+ weapon.dat
+ * Support for loading III/VC CLEO scripts inside the modloader directory.
+
+v0.3.1 (Jun 13 2016)
+------------------------
+ * First GTA III public release.
+
+v0.3.0 (Jun 12 2016)
+------------------------
+ * First GTA Vice City public release.
+
 v0.2.5 (Aug 15 2015)
 ------------------------
  * Support for UTF-8, UTF-16 and UTF-32 readme files.

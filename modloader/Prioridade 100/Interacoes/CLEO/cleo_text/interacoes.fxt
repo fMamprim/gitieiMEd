@@ -1,0 +1,91 @@
+ITAJ ~k~~GO_FORWARD~ e ~k~~GO_BACK~ escolhem.~N~~k~~VEHICLE_ENTER_EXIT~ Confirmar~N~~k~~PED_SPRINT~ Sair
+ITTP ~1~:~1~
+ITTZ ~1~:0~1~
+ITM01 Hambªrguer
+ITM02 Pizza
+ITM03 Bebida
+ITM05 Cochilar 2 horas
+ITM06 Dormir 8 horas
+ITM07 Dormir e salvar
+ITM08 Descansar
+ITM09 Ver TV
+ITM10 Jogar videogame
+ITM12 Pedir comida ($15)
+ITM13 Jogar
+ITM14 Conversar na internet
+ITM16 Trocar de roupa
+ITM17 Guardar as armas
+ITM18 Pegar as armas
+ITM21 Marca no mapa
+ITM22 Casa do CJ
+ITM23 Dispensar o t˜xi
+ITM31 Cumprimentar
+ITM32 Bater papo
+ITM33 Elogiar
+ITM34 Fofocar
+ITM35 Provocar
+ITM36 Chamar para o grupo
+ITT01 Geladeira
+ITT02 Cama
+ITT03 Conversa
+ITT04 Sof˜
+ITT05 T˜xi
+ITT06 Computador
+ITT07 Guarda-roupa
+ITT08 Armas
+ITR01 ~s~F§lego cheio e mais resistŸncia por um tempo.
+ITR02 ~s~Vida recuperada. A vida m˜xima aumentou por um tempo.
+ITR03 ~s~Mšos limpas: a pr¦xima refeiœšo rende o dobro.
+ITR04 ~s~Comida caseira: a vida m˜xima aumentou bastante.
+ITR05 ~s~CJ est˜ limpo e com mais sex appeal.
+ITR06 ~s~CJ nšo aguentou segurar...
+ITR07 ~s~CJ est˜ animado: cansa menos ao correr.
+ITR08 ~s~O t˜xi j˜ est˜ a caminho.
+ITR09 ~s~O t˜xi est˜ a caminho. Veja a marca no radar.
+ITR10 ~s~Nenhum t˜xi pode vir agora.
+ITR11 ~s~O t˜xi chegou. Chegue perto e aperte F.
+ITR12 ~s~O entregador nšo achou o CJ. O dinheiro voltou.
+ITR13 ~s~Nšo h˜ mais nada aqui.
+ITR14 ~s~CJ achou um trocado no lixo.
+ITR15 ~s~CJ achou um lanche ainda bom.
+ITR16 ~s~Nada de ªtil.
+ITR17 ~s~Essa desceu bem.
+ITR18 ~s~J˜ h˜ um pedido a caminho.
+ITR19 ~s~Pedido feito. A pizza chega em instantes.
+ITR20 ~s~CJ nšo tem dinheiro para isso.
+ITR21 ~s~A pizza chegou!
+ITR22 ~s~Armas guardadas.
+ITR23 ~s~Armas de volta com o CJ.
+ITR24 ~s~Nšo h˜ armas para isso.
+ITR25 ~s~Nšo deu para abrir as roupas agora.
+ITR31 ~s~CJ foi bem recebido.
+ITR32 ~s~O papo foi bom.
+ITR33 ~s~O elogio agradou.
+ITR35 ~s~Agora CJ arrumou briga!
+ITR36 ~s~Entrou para o grupo.
+ITR37 ~s~O grupo do CJ est˜ cheio.
+ITR38 ~s~Fugiu do CJ.
+ITR39 ~s~O elogio agradou e rendeu respeito.
+ITR41 ~s~Nšo quis conversa.
+ITR42 ~s~Nšo quis conversa: CJ precisa de um banho.
+ITR43 ~s~CJ ainda nšo tem respeito para isso.
+ITB01 Fome
+ITB02 Energia
+ITB03 Higiene
+ITB04 Banheiro
+ITB05 Diversšo
+ITB06 Social
+ITL01 ~s~CJ est˜ com fome.
+ITL02 ~s~CJ est˜ cansado.
+ITL03 ~s~CJ precisa de um banho.
+ITL04 ~s~CJ precisa ir ao banheiro.
+ITL05 ~s~CJ est˜ entediado.
+ITL06 ~s~CJ quer conversar com algužm.
+ITG00 Dizem que a Tableau, em Rodeo, vende m¦veis de grife. Est˜ marcada no mapa.
+ITG01 Dizem que h˜ uma ponta de estoque de m¦veis em Palomino Creek. Est˜ marcada no mapa.
+ITG02 Dizem que a Homebuys, em East Los Santos, tem m¦veis para a fam¢lia. Est˜ marcada no mapa.
+ITG03 Dizem que h˜ uma casa — venda em Los Flores. Est˜ marcada no mapa.
+ITG04 Dizem que h˜ uma casa — venda em Glen Park. Est˜ marcada no mapa.
+ITG05 Dizem que h˜ um bunker escondido no deserto. Est˜ marcado no mapa.
+ITG06 Dizem que a joalheria de Rodeo guarda uma fortuna. Est˜ marcada no mapa.
+ITG07 Dizem que a pizzaria de Idlewood procura entregadores. Est˜ marcada no mapa.

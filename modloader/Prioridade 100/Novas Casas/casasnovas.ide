@@ -1,0 +1,18 @@
+objs
+19670, cn_r6, smallsfhs, 100, 0
+19671, cn_r1, lasmall1int2, 100, 0
+19672, cn_r1_2, lasmall1int2, 100, 0
+19673, cn_r1_3, lasmall1int2, 100, 0
+19674, cn_e12, vghotelnice, 100, 0
+19675, cn_e12_2, vghotelnice, 100, 4
+19676, cn_e4, genhotelsave, 100, 0
+19677, cn_e4_2, genhotelsave, 100, 0
+19690, cn_f02, glenphouse_lax, 80, 128
+19691, cn_f03, glenphouse_lax, 80, 128
+19696, cn_folha1, dave_door_2b, 150, 0
+19697, cn_folha2, dave_door_2b, 150, 0
+19698, cn_moldura, dave_door_2b, 290, 0
+19687, cn_folha3, cn_vidro, 150, 0
+19688, cn_folha4, cn_vidro, 150, 0
+19689, cn_moldura2, cn_vidro, 290, 0
+end

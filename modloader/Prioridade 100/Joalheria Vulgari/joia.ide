@@ -1,0 +1,27 @@
+objs
+19573, joia_casca, joia, 299, 0
+19574, joia_exposta, joia, 60, 0
+19575, joia_alfa, joia, 80, 2097156
+19576, joia_v1, joia, 60, 0
+19577, joia_v2, joia, 60, 0
+19578, joia_v3, joia, 60, 0
+19579, joia_v4, joia, 60, 0
+19580, joia_v5, joia, 60, 0
+19581, joia_v6, joia, 60, 0
+19582, joia_v7, joia, 60, 0
+19583, joia_v8, joia, 60, 0
+19584, joia_fachada, joia, 299, 0
+19585, gno_alfa, joia, 80, 2097156
+19586, gno_v1, joia, 60, 0
+19587, gno_v2, joia, 60, 0
+19588, gno_v3, joia, 60, 0
+19589, gno_v4, joia, 60, 0
+19590, gno_v5, joia, 60, 0
+19591, gno_v6, joia, 60, 0
+19592, gno_v7, joia, 60, 0
+19593, gno_v8, joia, 60, 0
+19594, gno_relogio, joia, 60, 0
+19595, gno_fachada, joia, 299, 0
+19598, joia_vidro, joia, 299, 2097156
+19599, gno_vidro, joia, 299, 2097156
+end

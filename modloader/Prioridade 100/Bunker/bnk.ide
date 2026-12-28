@@ -1,0 +1,27 @@
+objs
+19600, bnk_saguao, bnk, 250, 0
+19601, bnk_escada, bnk, 150, 0
+19602, bnk_poco, bnk, 150, 0
+19603, bnk_anel1, bnk, 150, 0
+19604, bnk_anel2, bnk, 150, 0
+19605, bnk_anel3, bnk, 150, 0
+19606, bnk_lances, bnk, 150, 0
+19607, bnk_comando, bnk, 90, 0
+19608, bnk_refeitorio, bnk, 90, 0
+19609, bnk_convivencia, bnk, 90, 0
+19610, bnk_dorm1, bnk, 90, 0
+19611, bnk_dorm2, bnk, 90, 0
+19612, bnk_banho, bnk, 90, 0
+19613, bnk_enfermaria, bnk, 90, 0
+19614, bnk_arsenal, bnk, 90, 0
+19615, bnk_tiro, bnk, 90, 0
+19616, bnk_academia, bnk, 90, 0
+19617, bnk_celas, bnk, 90, 0
+19618, bnk_maquinas, bnk, 90, 0
+19619, bnk_deposito, bnk, 90, 0
+19620, bnk_cisterna, bnk, 90, 0
+19621, bnk_paiol, bnk, 90, 0
+19622, bnk_grades, bnk, 60, 2097156
+19630, bnk_porta_d, bnk, 250, 0
+19631, bnk_porta_e, bnk, 250, 0
+end

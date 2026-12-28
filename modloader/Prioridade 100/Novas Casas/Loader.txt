@@ -1,0 +1,3 @@
+IDE DATA\MAPS\casasnovas.ide
+COLFILE 0 DATA\MAPS\casasnovas.col
+IPL DATA\MAPS\casasnovas.ipl

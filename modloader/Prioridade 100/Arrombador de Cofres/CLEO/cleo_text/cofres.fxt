@@ -1,0 +1,8 @@
+COF_H1 Aperte ~k~~PED_ANSWER_PHONE~ para arrombar o cofre.
+COF_H2 Gire o disco com ~k~~GO_LEFT~ e ~k~~GO_RIGHT~ e escute: no numero certo o clique soa diferente.~n~~k~~PED_SPRINT~ Marcar numero~n~~k~~VEHICLE_ENTER_EXIT~ Sair
+COF_H3 O alarme travou este cofre. Volte outro dia.
+COF_OK ~s~Cofre arrombado! ~g~$~1~
+COF_ERR Errado! Tentativas: ~1~
+COF_ALA ~r~O alarme do cofre disparou!
+COF_NUM ~1~
+COF_TR ?

@@ -1,0 +1,11 @@
+ESC_TIT Detector
+ESC_H1 Aperte ~k~~TOGGLE_SUBMISSIONS~ para ligar ou desligar o detector de escutas da van. As escutas so aparecem com ele ligado.
+ESC_H2 Quanto mais rapido o bipe, mais perto esta a escuta. A antena no teto da van aponta para ela.
+ESC_NAO ~s~Nenhum sinal por perto. Rode por Los Santos ate captar uma ~r~escuta~s~.
+ESC_SIM ~s~Sinal captado! Siga a antena da van ate a ~r~escuta~s~.
+ESC_PE ~s~A ~r~escuta~s~ esta bem perto. Saia da van e procure a pe.
+ESC_OFF ~s~Detector desligado.
+ESC_ONE ESCUTA ~1~ DE ~1~
+ESC_ALL TODAS AS ESCUTAS ENCONTRADAS!
+ESC_FIM A SAN News pagou pelas gravacoes da C.R.A.S.H. e deixou armas atras do lava-rapido de East Los Santos.
+ESC_LGE ~s~Voce se afastou demais da van. Detector desligado.

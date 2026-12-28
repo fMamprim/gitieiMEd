@@ -1,0 +1,3 @@
+IDE DATA\MAPS\grotti.ide
+COLFILE 0 DATA\MAPS\grotti.col
+IPL DATA\MAPS\grotti.ipl

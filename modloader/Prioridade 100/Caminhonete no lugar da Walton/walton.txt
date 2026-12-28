@@ -1,0 +1,7 @@
+Caminhonete no lugar da Walton (ID 478)
+As duas linhas abaixo sao lidas pelo ModLoader: aro das rodas (0.82) e rodas traseiras duplas (marca 20000000).
+O resto da dirigibilidade e igual ao da Walton original.
+
+478, walton, walton, car, WALTON, WALTON, null, worker, 6, 0, 0, -1, 0.82, 0.82, 0
+
+WALTON 1850.0 3534.0 2.5 0.0 0.0 0.0 75 0.70 0.70 0.5 4 150.0 14.0 25.0 4 D 6.5 0.5 0 35.0 1.6 0.12 0.0 0.35 -0.18 0.4 0.0 0.26 0.19 26000 20000040 10000006 1 1 0

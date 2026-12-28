@@ -1,0 +1,23 @@
+PIZ_H1 Aperte ~k~~TOGGLE_SUBMISSIONS~ para comeúar as entregas de pizza.
+PIZ_H2 Leve as pizzas aos clientes marcados no radar. Para jogar a caixa, olhe para o lado (~k~~VEHICLE_LOOKLEFT~ ou ~k~~VEHICLE_LOOKRIGHT~) e atire (~k~~VEHICLE_FIREWEAPON~). Volte ó pizzaria para pegar mais. ~k~~TOGGLE_SUBMISSIONS~ cancela.
+PIZ_NIV N¢vel ~1~
+PIZ_OK ~s~Pizza entregue! Gorjeta de ~g~$~1~~s~.
+PIZ_ACA ~s~As pizzas acabaram. Volte ó ~y~pizzaria~s~ para pegar mais.
+PIZ_FIM ~s~Todos os clientes foram atendidos. Volte ó ~y~pizzaria~s~.
+PIZ_CHE ~s~Moto abastecida com 6 pizzas.
+PIZ_PEG ~s~Vocü pegou a pizza de volta.
+PIZ_VOL ~s~Volte para a ~b~moto~s~!
+PIZ_LJE ~s~Nöo hò pizzaria por perto.
+PIZ_WIN Entregas completas! $~1~
+PIZ_VID ~s~Sua sa™de mòxima aumentou!
+PIZ_NAO Entregas encerradas
+PIZ_MOT ~r~A moto foi destru¢da.
+PIZ_LGE ~r~Vocü abandonou a moto.
+PIZ_TMP ~r~O tempo acabou.
+PIZ_CLI ~r~Um cliente morreu.
+PIZ_CAN ~s~Vocü cancelou as entregas.
+PIZ_MOR ~r~As entregas foram canceladas.
+PIZ_T0 Tempo ~1~:0~1~
+PIZ_T1 Tempo ~1~:~1~
+PIZ_QP Pizzas ~1~
+PIZ_QC Clientes ~1~

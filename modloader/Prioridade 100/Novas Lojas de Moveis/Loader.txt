@@ -1,0 +1,3 @@
+IDE DATA\MAPS\lojamov.ide
+COLFILE 0 DATA\MAPS\lojamov.col
+IPL DATA\MAPS\lojamov.ipl

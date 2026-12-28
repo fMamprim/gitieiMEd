@@ -1,0 +1,13 @@
+objs
+19500, senai_chao, senai, 299, 0
+19510, lodsenai_chao, senai, 1500, 0
+19501, senai_frente, senai, 299, 0
+19511, lodsenai_frente, senai, 1500, 0
+19502, senai_galpao, senai, 299, 0
+19512, lodsenai_galpao, senai, 1500, 0
+19503, senai_torre, senai, 299, 0
+19513, lodsenai_torre, senai, 1500, 0
+19504, senai_fundos, senai, 299, 0
+19514, lodsenai_fundos, senai, 1500, 0
+19505, senai_cerca, senai, 170, 2097156
+end

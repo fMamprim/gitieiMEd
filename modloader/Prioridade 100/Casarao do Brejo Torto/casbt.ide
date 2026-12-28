@@ -1,0 +1,10 @@
+objs
+19515, casbt_casa, casbt, 299, 0
+19525, lodcasbt_casa, casbt, 1500, 0
+19516, casbt_dentro, casbt, 130, 0
+19517, casbt_moveis, casbt, 70, 0
+19518, casbt_estufa, casbt, 250, 2097156
+19528, lodcasbt_estufa, casbt, 1500, 2097156
+19519, casbt_quintal, casbt, 150, 0
+19520, casbt_cerca, casbt, 150, 2097156
+end

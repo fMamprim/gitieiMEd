@@ -1,0 +1,109 @@
+{
+    "AreaTweaks": [
+        {
+            "cornerA": [ 2488.1206, -1715.7239, 1024.5084 ],
+            "cornerB": [ 2500.4949, -1686.9791, 1012.4912 ],
+            "lightsIntensityMult": 0.5,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "off"
+        },
+        {
+            "cornerA": [ 2333.89, -1640.02, 23.69 ],
+            "cornerB": [ 2321.55, -1650.74, 16.05 ],
+            "lightsIntensityMult": 0.5,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "off"
+        },
+        {
+            "cornerA": [ 2355.30, -1469.11, 30.72 ],
+            "cornerB": [ 2352.18, -1457.44, 25.60 ],
+            "lightsIntensityMult": 0.5,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "off"
+        },
+        {
+            "cornerA": [ -1892.87, 46.20, 1061.11 ],
+            "cornerB": [ -1835.49, 71.19, 1052.02 ],
+            "lightsIntensityMult": 0.4,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ 264.5036, 2043.303, 26.4411 ],
+            "cornerB": [ 286.8883, 1940.4865, 20.5239 ],
+            "lightsIntensityMult": 0.5,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ 332.3275, 1825.7651, 11.6267 ],
+            "cornerB": [ 262.1223, 1874.8203, 8.2284 ],
+            "lightsIntensityMult": 0.5,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ 1260.2146, -807.9478, 1086.3732 ],
+            "cornerB": [ 1250.837, -799.423, 1082.106 ],
+            "lightsIntensityMult": 1.0,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "off"
+        },
+        {
+            "cornerA": [ 2526.2, -1670.2, 1020.6 ],
+            "cornerB": [ 2539.0, -1677.2, 1014.4 ],
+            "lightsIntensityMult": 0.15,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ 2454.6, -1690.2, 1017.6 ],
+            "cornerB": [ 2446.5, -1697.2, 1012.5 ],
+            "lightsIntensityMult": 0.2,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ -2040.7, 151.6, 32.9 ],
+            "cornerB": [ -2057.2, 183.1, 27.7 ],
+            "lightsIntensityMult": 0.3,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ 408.6604, -12.4771, 1006.5276 ],
+            "cornerB": [ 415.7879, -24.8799, 999.9493 ],
+            "lightsIntensityMult": 0.4,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "off"
+        },
+        {
+            "cornerA": [ -198.7293, -28.6384, 1005.0109 ],
+            "cornerB": [ -205.1483, -22.5381, 1000.3965 ],
+            "lightsIntensityMult": 0.2,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "off"
+        },
+        {
+            "cornerA": [ 512.8592, -89.9499, 1002.4484 ],
+            "cornerB": [ 487.3468, -67.9835, 996.8281 ],
+            "lightsIntensityMult": 2.0,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ 1573.8334, -2694.8662, 14.0 ],
+            "cornerB": [ 1931.7151, -2661.9917, 10.8 ],
+            "lightsIntensityMult": 5.0,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        },
+        {
+            "cornerA": [ 2127.6421, 990.7227, 48.3783 ],
+            "cornerB": [ 2176.1421, 1043.3514, 31.8959 ],
+            "lightsIntensityMult": 0.3,
+            "lightsMaxIntensity": 2.0,
+            "spotLightsFog": "keep"
+        }
+    ]
+}

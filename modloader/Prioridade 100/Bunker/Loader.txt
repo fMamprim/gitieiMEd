@@ -1,0 +1,3 @@
+IDE DATA\MAPS\bnk.ide
+COLFILE 0 DATA\MAPS\bnk.col
+IPL DATA\MAPS\bnk.ipl

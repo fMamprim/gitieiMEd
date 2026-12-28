@@ -1,0 +1,3 @@
+IDE DATA\MAPS\joia.ide
+COLFILE 0 DATA\MAPS\joia.col
+IPL DATA\MAPS\joia.ipl

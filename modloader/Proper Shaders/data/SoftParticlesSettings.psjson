@@ -1,0 +1,20 @@
+{
+    "EffectsTweaks": [
+        {
+            "effect": "molotov_flame",
+            "softParticles": 0.0
+        },
+        {
+            "effect": "heli_dust",
+            "softParticles": 1.8
+        },
+        {
+            "effect": "riot_smoke",
+            "softParticles": 2.0
+        },
+        {
+            "effect": "WS_factorysmoke",
+            "softParticles": 2.5
+        }
+    ]
+}

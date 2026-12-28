@@ -1,0 +1,26 @@
+GRO_TIT Grotti
+GRO_CAR Carro
+GRO_PCO Preúo
+GRO_COR Cor
+GRO_A Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher o carro.~N~~k~~PED_SPRINT~ Escolher a cor~N~~k~~VEHICLE_ENTER_EXIT~ Sair
+GRO_B Use ~k~~GO_FORWARD~ e ~k~~GO_BACK~ para escolher a cor.~N~~k~~PED_SPRINT~ Comprar~N~~k~~VEHICLE_ENTER_EXIT~ Voltar
+GRO_BEM Bem-vindo ó Grotti. Pare na frente do balcöo para comprar um carro.
+GRO_MIS A Grotti nöo vende carros durante uma missöo. Volte depois.
+GRO_SEM ~s~Vocü nöo tem dinheiro para este carro.
+GRO_CHE ~s~O pòtio estò cheio. Tire um carro da frente da loja antes de comprar outro.
+GRO_OK ~s~Neg¶cio fechado! Seu carro estò no pòtio.
+GRO_H O carro û seu. Guarde-o em uma garagem para nöo perdü-lo.
+GRO01 Turismo
+GRO02 Cheetah
+GRO03 Infernus
+GRO04 Bullet
+GRO05 Super GT
+GRO06 Banshee
+GRC01 Vermelho
+GRC02 Amarelo
+GRC03 Preto
+GRC04 Branco
+GRC05 Prata
+GRC06 Azul
+GRC07 Verde
+GRC08 Rosa

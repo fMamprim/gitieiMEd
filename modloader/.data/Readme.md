@@ -3,20 +3,30 @@ Mod Loader
 
 ## What is it?
 
-Mod Loader is an ASI Plugin for Rockstar's Grand Theft Auto San Andreas that adds an extremely user-friendly and easy way to install and uninstall your modifications, without even messing around anything in your game installation.
+Mod Loader is a plugin for Grand Theft Auto III, Vice City and San Andreas that adds an easy and user-friendly way to install and uninstall modifications into the game, as if the game had official modding support. No changes are ever made to the original game files, everything is injected on the fly, at runtime!
 
-The usage is simple, you just have to create one or more folders inside modloader directory and then drop the mod contents there. It's done.
-It is recommended to have one folder for each modification you have.
+The usage is as simple as inserting the mod files into the modloader/ directory. Uninstalling is as easy as that too, delete the mod files and you are done. Hot swapping mods while the game is running? By using Mod Loader you can!
+
+Still not sure? Check out this nice [video](https://www.youtube.com/watch?v=TvRpQa8dJ7E) from Ivy.
 
 ## Installing Mod Loader
 
-Mod Loader depends on an [ASI Loader](http://www.gtagarage.com/mods/show.php?id=21709), make sure you have it!
+### GTA San Andreas
 
-Then just extract *modloader.asi* and *modloader* folder into your game directory.
+  Mod Loader requires an [ASI Loader](http://www.gtagarage.com/mods/show.php?id=21709). 
+  
+  Extract *modloader.asi* and the *modloader* folder into your game directory.
 
-## Installing Mods in Mod Loader
+### GTA Vice City or GTA III:
 
-To install a mod in Mod Loader, it's extremely simple, just extract the contents of the mod **into a folder** inside *modloader* directory.
+  Mod Loader requires the [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases).
+  
+  Extract *modloader.asi* into the *scripts/* directory and the *modloader* folder into your game directory.
+
+
+## Installing Modifications
+
+Extract the mod contents into a folder inside the *modloader* directory.
 
 That means the following are valid installation methods:
 
@@ -29,66 +39,65 @@ But the following is **NOT** valid:
  - modloader/.data/infernus.dff
 
 
-## Uninstalling Mods from Mod Loader
+## Uninstalling Modifications
 
 Even simpler, just delete the mod content from *modloader* directory.
+
 If you just want to disable the mod for a while, go to the in-game menu and disable it or edit *modloader.ini* manually. 
 
-## Highlights and Features
+## Highlights
 
 - Do not replace **ANY** original file, never, really.
 - Let Mod Loader take care of everything
-    + Data files merging.
-        * Therefore you can for example have 70 handling.cfg files at modloader and they'll all work perfectly fine.
-    + Readme files reading
-        * No need to care about taking the data line from the readme file and placing in the data file, Mod Loader does that for you too!
-- Refreshable mods
-    + Change or add the files while the game is running and see the results immediatelly!!!!
-- Command line support
-    + See *modloader/.data/Command Line Arguments.md*
-- In-Game menu for configurations
-    + Go to *Options > Mod Loader Setup*
-    + When the menu is not available, do it manually by editing *modloader/modloader.ini* and *modloader/.data/config.ini*
-- Profiles, so you can have many games in one.
-    + Read *modloader/.data/Profiles.md for details*
+- Data files merging. You can for example have 70 handling.cfg files at modloader and they'll all work perfectly fine.
+- Readme files reading. No need to care about taking the data line from the readme file and placing in the data file, Mod Loader does that for you too!
+- Refreshable mods. Change or add the files while the game is running and see the results immediately!
+- Command line support. See *modloader/.data/Command Line Arguments.md*.
+- In-Game menu for configurations. Go to *Options > Mod Configuration*.
 
 ### Have you found a bug?
 
-It's essential to report bugs, so the loader gets improved, to report a bug go to any of the following channels:
+Found a bug? Report it on [our issue tracker](https://github.com/thelink2012/modloader/issues).
 
- * On GitHub, using [our issue tracker](https://github.com/thelink2012/sa-modloader/issues)
- * English support on [GTA Forums](http://gtaforums.com/topic/669520-sarel-mod-loader/)
- * Portuguese support on [Brazilian Modding Studio Forums](http://brmodstudio.forumeiros.com/t3591-mod-loader-topico-oficial)
-
-When reporting a bug **PLEASE** provide the *modloader/modloader.log* file created just after the crash and give some detailed information on how to reproduce the bug.
+Please include the *modloader/modloader.log* file created just after the crash and steps to reproduce.
 
 ### Supported Executables
 
-Not all executables are supported at the moment, the supported ones are:
+Supported game versions:
 
- + 1.0 US *(all versions)*
- + 1.0 EU *(all versions)*
+ + GTA III 1.0
+ + GTA VC 1.0
+ + GTA SA 1.0 US
+ + GTA SA 1.0 EU
 
 ## Download
 
-You can download the lastest version of Mod Loader from:
+You can download the latest version of Mod Loader from:
 
- * [GTA Garage](http://www.gtagarage.com/mods/show.php?id=25377), for the lastest stable build
- * [GitHub](https://github.com/thelink2012/modloader/releases), for the lastest (including unstable) builds
+ * [GTA Garage](http://www.gtagarage.com/mods/show.php?id=25377) — latest stable build
+ * [GitHub](https://github.com/thelink2012/modloader/releases) — latest builds, including unstable
 
 ## Source Code
 
 Mod Loader is a open source project, feel free to learn and contribute.
 The source code is licensed under the MIT License, check it out on [GitHub](https://github.com/thelink2012/modloader/).
 
-## Credits
+## Contributors
 
-Finally, let's go to the credits.
+Originally developed by LINK/2012 with contributions, support, and testing from
 
-#### Developer
-  * LINK/2012 (<dma_2012@hotmail.com>)
+- Andryo
+- ArtututuVidor$
+- CookiePLMonster
+- Fabio3rs
+- Gramps
+- Junior_Djjr
+- JNRois12
+- LINK/2012
+- rokuniichi
+- Silent
+- ThirteenAG
+- TheComputerGuy96
+- TJGM
 
-#### Special Thanks To
-  * ArtututuVidor$, Andryo, Junior_Djjr, JNRois12 for alpha-testing
-  * Gramps and TJGM for emotional support.
-  * SilentPL for additional support
+and many many other folks.

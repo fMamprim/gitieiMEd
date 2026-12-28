@@ -1,0 +1,201 @@
+{
+    "ModelTweaks": [
+        {
+            "model": 11388,
+            "lightsIntensityMult": 0.0,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 3110,
+            "lightsIntensityMult": 0.3,
+            "lightsType": "point",
+            "lightsFogType": "point",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 17517,
+            "lightsIntensityMult": 0.6,
+            "lightsType": "point",
+            "lightsFogType": "point",
+            "lightsZOffset": 1.0
+        },
+        {
+            "model": 1290,
+            "lightsIntensityMult": 1.5,
+            "lightsType": "spot",
+            "lightsFogType": "spot",
+            "lightsZOffset": 0.0,
+            "lightsMoveTo": [ [ 2.984, 0.01, 5.321 ], [ -2.989, 0.01, 5.323 ] ]
+        },
+        {
+            "model": 1231,
+            "lightsIntensityMult": 1.2,
+            "lightsType": "point",
+            "lightsFogType": "point",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1232,
+            "lightsIntensityMult": 0.8,
+            "lightsType": "point",
+            "lightsFogType": "point",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1226,
+            "lightsIntensityMult": 2.0,
+            "lightsType": "spot",
+            "lightsFogType": "spot",
+            "lightsZOffset": 0.1
+        },
+        {
+            "model": 1297,
+            "lightsIntensityMult": 2.0,
+            "lightsType": "spot",
+            "lightsFogType": "spot",
+            "lightsZOffset": 0.1
+        },
+        {
+            "model": 1283,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1284,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1315,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "point",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1350,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1351,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1352,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 3855,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "point",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 8548,
+            "lightsIntensityMult": 0.9,
+            "lightsType": "point",
+            "lightsFogType": "point",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 3463,
+            "lightsIntensityMult": 2.0,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 3516,
+            "lightsIntensityMult": 2.0,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1294,
+            "lightsIntensityMult": 2.0,
+            "lightsType": "spot",
+            "lightsFogType": "spot",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 3460,
+            "lightsIntensityMult": 2.0,
+            "lightsType": "spot",
+            "lightsFogType": "spot",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 3754,
+            "lightsIntensityMult": 0.5,
+            "lightsType": "spot",
+            "lightsFogType": "spotHigh",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1278,
+            "lightsIntensityMult": 0.5,
+            "lightsType": "spot",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 1540,
+            "lightsIntensityMult": 0.3,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": 11388,
+            "lightsIntensityMult": 0.0,
+            "lightsType": "point",
+            "lightsFogType": "none",
+            "lightsZOffset": 0.0
+        },
+        {
+            "model": "WhiteNeonTube1",
+            "lightsIntensityMult": 0.1
+        },
+        {
+            "model": "RedNeonTube1",
+            "lightsIntensityMult": 0.1
+        },
+        {
+            "model": "GreenNeonTube1",
+            "lightsIntensityMult": 0.1
+        },
+        {
+            "model": "YellowNeonTube1",
+            "lightsIntensityMult": 0.1
+        },
+        {
+            "model": "BlueNeonTube1",
+            "lightsIntensityMult": 0.1
+        },
+        {
+            "model": "AmbulanceLights1",
+            "lightsIntensityMult": 0.4
+        },
+        {
+            "model": "police_lights01",
+            "lightsIntensityMult": 0.4
+        }
+    ]
+}
